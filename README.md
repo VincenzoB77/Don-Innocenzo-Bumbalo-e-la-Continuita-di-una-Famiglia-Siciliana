@@ -243,6 +243,17 @@ antiquaria: significa riconoscere come l'identità di una famiglia storica sicil
 attraverso la complementarità dei suoi rami — quello ecclesiastico, quello baronale e quello intellettuale —
 in un dialogo ininterrotto tra le radici del passato e la responsabilità del presente
 
+Fonti e Bibliografia
+ 
+Antinoro, Carmelo, Memorie storiche di Favara (sezione dedicata alla Chiesa S. Antonio da Padova e convento
+dei frati Minori francescani e alle chiese storiche favaresi).
+
+Sciara, Filippo, Favara – Guida storica e artistica, Sarcuto s.r.l., 1997.
+
+Archivio e Memoria Storica della Famiglia Bumbalo, documentazione genealogica e atti della tradizione
+baronale.
+ 
+
 Questo studio ricostruisce, attraverso fonti storiche, documentarie e genealogiche, la presenza della famiglia Bumbalo nella storia di Favara e il ruolo svolto da Don Innocenzo Bumbalo nella vita religiosa e culturale della comunità locale. Partendo dall'analisi di documenti archivistici e testimonianze storiografiche, il lavoro esamina i legami tra i diversi rami della famiglia, distinguendo rigorosamente tra evidenze documentate e ricostruzioni genealogiche probabili.
 
 Oltre alla dimensione genealogica, l'opera propone una riflessione sul rapporto tra memoria, identità e continuità storica, mostrando come le vicende individuali si intreccino con quelle della comunità, delle istituzioni religiose e del territorio. La figura di Don Innocenzo Bumbalo viene così collocata all'interno di una più ampia narrazione sulla trasmissione intergenerazionale dei valori, sul mecenatismo religioso e sulla persistenza della memoria familiare nel tempo.
