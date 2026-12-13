@@ -1,4 +1,4 @@
-S AGGIO STORICO E GENEALOGICO
+SAGGIO STORICO E GENEALOGICO
 
 La memoria della pietra e la continuità della stirpe
 
