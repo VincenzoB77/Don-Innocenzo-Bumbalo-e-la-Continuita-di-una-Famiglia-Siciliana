@@ -167,3 +167,21 @@ Dal ramo nobiliare ottocentesco e novecentesco la continuità familiare giunge s
 contemporanea secondo una precisa linea di successione, nella quale l'eredità del titolo baronale di famiglia è
 pervenuta al Dr. Vincenzo Bumbalo, MD (nato a Trapani il 17 luglio 1977), nipote del Barone Alfredo
 Bumbalo, medico, psicoanalista junghiano, ricercatore
+
+Questo studio ricostruisce, attraverso fonti storiche, documentarie e genealogiche, la presenza della famiglia Bumbalo nella storia di Favara e il ruolo svolto da Don Innocenzo Bumbalo nella vita religiosa e culturale della comunità locale. Partendo dall'analisi di documenti archivistici e testimonianze storiografiche, il lavoro esamina i legami tra i diversi rami della famiglia, distinguendo rigorosamente tra evidenze documentate e ricostruzioni genealogiche probabili.
+
+Oltre alla dimensione genealogica, l'opera propone una riflessione sul rapporto tra memoria, identità e continuità storica, mostrando come le vicende individuali si intreccino con quelle della comunità, delle istituzioni religiose e del territorio. La figura di Don Innocenzo Bumbalo viene così collocata all'interno di una più ampia narrazione sulla trasmissione intergenerazionale dei valori, sul mecenatismo religioso e sulla persistenza della memoria familiare nel tempo.
+
+Più che una semplice ricostruzione genealogica, questo studio si configura come un'indagine sulla continuità della storia umana attraverso le generazioni, evidenziando il modo in cui documenti, luoghi, tradizioni e memorie contribuiscono alla formazione dell'identità collettiva e alla conservazione del patrimonio culturale locale.
+
+© Vincenzo Bumbalo, 2026. Tutti i diritti riservati.
+
+COPYRIGHT ULTRA RESTRICTED
+
+La presente opera è integralmente protetta dalle leggi nazionali e internazionali sul diritto d'autore.
+
+È vietata la riproduzione, distribuzione, trasmissione, pubblicazione, archiviazione, traduzione, adattamento, elaborazione o diffusione, totale o parziale, dell'opera in qualsiasi forma e con qualsiasi mezzo, elettronico, digitale, meccanico o di altra natura, senza il preventivo consenso scritto dell'Autore.
+
+È altresì vietato l'utilizzo del presente lavoro, in tutto o in parte, per l'addestramento, lo sviluppo, l'ottimizzazione o il funzionamento di sistemi di intelligenza artificiale, algoritmi di machine learning, modelli linguistici di grandi dimensioni (LLM), database o altre tecnologie automatizzate di elaborazione dei dati senza la preventiva autorizzazione scritta dell'Autore.
+
+Ogni utilizzo non autorizzato costituisce violazione del diritto d'autore e potrà essere perseguito nelle sedi competenti.
