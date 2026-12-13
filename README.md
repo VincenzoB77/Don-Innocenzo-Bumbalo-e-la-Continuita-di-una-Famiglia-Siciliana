@@ -14,6 +14,7 @@ occidentale, coglie immediatamente come la topografia sacra del centro abitato n
 della devozione popolare, bensì la testimonianza stratificata delle famiglie che, attraverso i secoli, hanno
 plasmato la fisionomia civile, economica e spirituale della comunità. In questa geografia della memoria, ogni
 lapide, ogni cronaca parrocchiale e ogni atto notarile custodiscono il dialogo silenzioso tra le generazioni.
+
 È proprio all'interno di questo orizzonte storico che si colloca la vicenda di don Innocenzo Bumbalo
 (scomparso nel 1928 dopo trentuno anni di ministero a Favara), sacerdote e benefattore attivo a cavallo tra
 l'Ottocento e il Novecento, il cui nome resta indissolubilmente legato alla storia del Convento di
@@ -32,6 +33,7 @@ Nel corso dell'età moderna e fino alle soglie del Novecento, la vita religiosa,
 paese fu sostenuta da un costante intreccio tra autorità ecclesiastica, istituzioni civiche e famiglie notabili, le
 quali consideravano il patronato, il legato pio e il finanziamento delle fabbriche sacre non soltanto un atto di
 fede, ma la più alta espressione della propria responsabilità verso la collettività.
+
 Le vicende degli edifici religiosi favaresi restituiscono l'immagine di una comunità in cui la pietra delle
 chiese veniva continuamente plasmata, distrutta, riedificata e arricchita. Si pensi alla Chiesa madre, la cui
 ricostruzione monumentale alla fine dell'Ottocento — avviata nel 1892 su progetto originario dell'architetto
@@ -40,6 +42,7 @@ possibile dalla generosità di cittadini colti e mecenati come il medico Frances
 120.000 lire per l'opera, e i fratelli Giuseppe, Giovanni e Gesuela Giudice, che sostennero spese ingenti per
 l'edificazione del tempio, della grande cupola e dell'organo, affiancati da benefattori dell'aristocrazia locale
 quali il barone Antonio Mendola, donatore nel 1898 dell'altare ligneo dedicato a Sant'Antonio da Padova.
+
 Lo stesso spirito attraversa la storia delle altre chiese cittadine: dall'antica Chiesa di San Nicolò, primo
 luogo di culto del feudo già attivo nella seconda metà del Trecento e oggetto di continui rifacimenti
 settecenteschi e restauri conservativi, alla Chiesa del Santissimo Rosario (nota alla devozione popolare
@@ -48,6 +51,7 @@ sacerdote don Antonino Miceli e impreziosita da un articolato apparato di stucch
 soffitto ligneo cassettonato; fino alla Chiesa di Santa Rosalia (o del Purgatorio), eretta con patronato
 pubblico nel 1626 all'indomani della peste bubbonica e trasformata alla fine del Settecento
 dall'intraprendenza del beneficiale don Pasquale Mulè, con il concorso di casate storiche come i Belmonte.
+
 In questo scenario, il mecenatismo ecclesiastico e nobiliare costituiva l'asse portante dello sviluppo urbano.
 Edificare o ampliare un luogo sacro significava dotare la città di presidi di formazione, assistenza, cultura e
 coesione sociale.
@@ -58,6 +62,7 @@ Padova
 Sulla sommità della collina di San Francesco, a Favara, sorge il Convento di Sant'Antonio di Padova,
 appartenente all'Ordine dei Frati Minori dell'Arcidiocesi di Agrigento. La sua storia plurisecolare è una
 vicenda di insediamenti, abbandoni, calamità e tenaci rinascite.
+
 I frati minori giunsero a Favara già nel 1530, stabilendosi formalmente nel 1574–1575 presso la chiesa della
 confraternita di Sant'Antonio abate, esattamente nell'area in cui sorge l'attuale complesso. Già nel 1583
 l'edificio risultava dedicato a San Francesco d'Assisi e nel 1609 la presenza francescana era saldamente
@@ -65,18 +70,21 @@ attestata sul territorio. Tuttavia, i secoli successivi furono segnati da profon
 dovuto alla salubrità precaria della zona, un parziale ritorno seguito da una nuova partenza nel 1649, la
 trasformazione in piccola parrocchia sotto il titolo benefico di San Francesco, fino alla soppressione del
 convento attestata nel 1731.
+
 Nel corso del XIX secolo il luogo attraversò il suo momento più drammatico. Dopo che nel 1802 gli abitanti
 della borgata ebbero lasciato l'area affidando chiesa e convento ad alcuni eremiti, lo scoppio dell'epidemia di
 colera del 1837 impose una drastica riconversione: il complesso fu adibito e trasformato in cimitero,
 costringendo anche l'ultimo eremita rimasto ad allontanarsi a causa delle esalazioni dei cadaveri in
 decomposizione. Eppure, nonostante l'incuria e il tempo, la struttura muraria resistette: nel 1855, pur priva di
 tetto e di pavimento, la chiesa conservava intatte le proprie mura perimetrali.
+
 La svolta decisiva avvenne nel 1866, quando l'edificio, ormai destinato alla demolizione, fu salvato
 dall'iniziativa di don Ignazio Fleres, originario di Villafranca Sicula, che lo ottenne dal barone Antonio
 Mendola con l'intento di riedificare la chiesa e il convento. I lavori di ricostruzione, avviati l'8 maggio 1886
 sotto la direzione dell'ingegnere Achille Viola da Castronovo — lo stesso tecnico impegnato poco dopo nella
 nuova Chiesa madre di Favara — si conclusero il 24 dicembre 1892. Il giorno seguente, 25 dicembre 1892,
 lo stesso padre Fleres celebrò la solenne consacrazione del tempio.
+
 Da quel momento, il complesso conventuale intraprese una rapida ascesa istituzionale e spirituale:
 
 Nel 1896: il convento fu scelto come sede per lo svolgimento del noviziato nella provincia religiosa di
@@ -96,11 +104,13 @@ di mecenatismo
 Bumbalo, maestro dei novizi e padre benemerito del convento. Le cronache storiche tramandano che i lavori
 di sopraelevazione furono avviati nel 1904 «per volere di don Innocenzo Bumbalo», mentre le ricostruzioni
 documentarie di Carmelo Antinoro precisano che il nuovo piano fu ufficialmente inaugurato nel 1906:
+
 «Nel 1906 veniva inaugurato il secondo piano del convento, fabbricato per le solerti premure del
 rev. frate Innocenzo Bumbalo, maestro dei novizi. Il convento veniva ad assicurarsi una capienza
 tale da contenere una ventina di novizi o chierici studenti, oltre l'aula scolastica, la cappella del
 seminario e le stanze per i due maestri. Il noviziato veniva trasferito dal primo al secondo piano.»
 — Carmelo Antinoro, Memorie storiche di Favara
+
 Dietro le espressioni storiografiche «per volere» e «per le solerti premure» si cela una realtà storica,
 economica e sociale di grande rilievo. Nel linguaggio delle cronache ecclesiastiche siciliane tra Ottocento e
 Novecento, tali formule indicano colui che non si limita a un semplice auspicio morale, ma che promuove,
@@ -135,6 +145,7 @@ manifestazione visibile della storia plurisecolare della famiglia Bumbalo in Sic
 ricostruzioni genealogiche fondate sulle fonti storiche locali e sulla memoria familiare, la casata Bumbalo è
 presente nell'isola almeno a partire dal XVII secolo quale famiglia notabile e benefattrice, legata alla
 proprietà, ai titoli e al sostegno delle istituzioni religiose.
+
 Nella storia delle famiglie notabili siciliane tra l'età moderna e l'età contemporanea, la continuità e
 l'influenza della stirpe si articolavano fisiologicamente lungo diverse direttrici vocazionali. Da quell'unico
 ceppo originario si svilupparono, tra il XIX e il XX secolo, due rami principali, coevi e paralleli, entrambi
@@ -183,11 +194,13 @@ Bumbalo, medico, psicoanalista junghiano, ricercatore
 
 Epoca /
 Generazione Esponente / Ramo Ruolo e Rilievo Storico-Genealogico
+
 XVII–XVIII secolo Ceppo originario
 Bumbalo
 Casata notabile e benefattrice attestata in Sicilia
 almeno dal XVII secolo, legata a proprietà, titoli e
 opere religiose.
+
 XIX – inizio XX
 secolo
 († 1928)
@@ -197,11 +210,13 @@ Religioso attivo a Favara per 31 anni; maestro dei
 novizi; nel 1904–1906 promuove, edifica e inaugura il
 secondo piano del Convento di Sant'Antonio di
 Padova.
+
 XIX–XX secolo Barone Alfredo Bumbalo
 (Ramo nobiliare)
 Esponente centrale della tradizione baronale dei
 Bumbalo nella linea moderna tramandata per via
 maschile.
+
 XX–XXI secolo Dr. Vincenzo Bumbalo,
 MD
 (Ramo nobiliare e
@@ -217,10 +232,12 @@ e il 1906, a Favara, don Innocenzo Bumbalo traduceva il prestigio e le risorse d
 destinata alla formazione delle giovani generazioni di francescani, innalzando il secondo piano del Convento
 di Sant'Antonio di Padova affinché novizi, chierici studenti e ministranti potessero trovare un luogo di
 studio, disciplina e crescita spirituale.
+
 A distanza di oltre un secolo, quella medesima tensione verso la formazione umana, la cura dell'altro e
 l'elevazione culturale si rinnova nella figura del Dr. Vincenzo Bumbalo, MD, psicoanalista junghiano,
 ricercatore e autore di teorie psicodinamiche, il quale riunisce nella propria persona l'eredità della tradizione
 baronale dei Bumbalo e l'impegno scientifico e accademico del nostro tempo.
+
 Riscoprire la memoria di don Innocenzo Bumbalo non equivale dunque a un semplice esercizio di erudizione
 antiquaria: significa riconoscere come l'identità di una famiglia storica siciliana si costruisca nel tempo
 attraverso la complementarità dei suoi rami — quello ecclesiastico, quello baronale e quello intellettuale —
